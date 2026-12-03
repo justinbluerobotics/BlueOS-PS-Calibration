@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [ dev ]
+    tags: [ "v*" ]
 
 jobs:
   build:
@@ -37,5 +38,5 @@ jobs:
           push: true
           platforms: linux/arm/v7, linux/arm64, linux/amd64
           tags: |
-            ${{ env.ECR_REGISTRY }}/${{ env.ECR_REPOSITORY }}:1.0.0
+            ${{ env.ECR_REGISTRY }}/${{ env.ECR_REPOSITORY }}:2.0.0
           provenance: false
