@@ -8,6 +8,7 @@ on:
 
 jobs:
   build:
+    if: false  # Disabled: requires Blue Robotics ECR credentials this repo does not have.
     runs-on: ubuntu-latest
     steps:
       - name: Get and set credentials variables
