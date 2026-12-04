@@ -39,7 +39,7 @@ LABEL company='{\
     "name": "Blue Robotics",\
     "email": "support@bluerobotics.com"\
 }'
-LABEL readme="https://raw.githubusercontent.com/rjehangir/blueos-ps-calibration/master/README.md"
+LABEL readme="https://raw.githubusercontent.com/justinbluerobotics/BlueOS-PS-Calibration/main/README.md"
 LABEL type="device-integration"
 LABEL tags='[\
   ""\
